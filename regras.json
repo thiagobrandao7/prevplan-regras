@@ -1,0 +1,62 @@
+{
+  "formato": 1,
+  "versao": "2026-12-13",
+  "conferido_em": "2026-12-13",
+  "observacao": "Regras do IRRF, do INSS e do PREVPLAN por período de vigência. Para uma mudança de lei, acrescente um novo período com o mês em que ela entra em vigor ('desde', AAAA-MM), atualize 'versao' e 'conferido_em' e publique. Nunca apague os períodos antigos: eles servem para recalcular meses passados.",
+  "periodos": [
+    {
+      "desde": "2025-01",
+      "nome": "regras de janeiro a abril de 2025",
+      "irrf": {
+        "faixas": [[2259.20, 0, 0], [2826.65, 0.075, 169.44], [3751.05, 0.15, 381.44], [4664.68, 0.225, 662.77], [null, 0.275, 896.00]],
+        "dependente": 189.59,
+        "simplificado": 564.80,
+        "parcela65": 1903.98,
+        "reducao": null,
+        "lei_tabela": "Lei 14.848/2024"
+      },
+      "inss": {"faixas": [[1518.00, 0.075], [2793.88, 0.09], [4190.83, 0.12], [8157.41, 0.14]], "norma": "Portaria Interministerial MPS/MF nº 6/2025"},
+      "rpps": {"aliquota": 0.14, "lei": "Lei Municipal 1.232/2020", "patronal": ""}
+    },
+    {
+      "desde": "2025-05",
+      "nome": "regras de maio a dezembro de 2025",
+      "irrf": {
+        "faixas": [[2428.80, 0, 0], [2826.65, 0.075, 182.16], [3751.05, 0.15, 394.16], [4664.68, 0.225, 675.49], [null, 0.275, 908.73]],
+        "dependente": 189.59,
+        "simplificado": 607.20,
+        "parcela65": 1903.98,
+        "reducao": null,
+        "lei_tabela": "Lei 15.191/2025 (MP 1.294/2025)"
+      },
+      "inss": {"faixas": [[1518.00, 0.075], [2793.88, 0.09], [4190.83, 0.12], [8157.41, 0.14]], "norma": "Portaria Interministerial MPS/MF nº 6/2025"},
+      "rpps": {"aliquota": 0.14, "lei": "Lei Municipal 1.232/2020", "patronal": ""}
+    },
+    {
+      "desde": "2026-01",
+      "nome": "regras vigentes desde janeiro de 2026",
+      "irrf": {
+        "faixas": [[2428.80, 0, 0], [2826.65, 0.075, 182.16], [3751.05, 0.15, 394.16], [4664.68, 0.225, 675.49], [null, 0.275, 908.73]],
+        "dependente": 189.59,
+        "simplificado": 607.20,
+        "parcela65": 1903.98,
+        "reducao": {"zera_ate": 5000.00, "maximo": 312.89, "ate": 7350.00, "a": 978.62, "b": 0.133145, "lei": "Lei 15.270/2025"},
+        "lei_tabela": "Lei 15.191/2025"
+      },
+      "inss": {"faixas": [[1621.00, 0.075], [2902.84, 0.09], [4354.27, 0.12], [8475.55, 0.14]], "norma": "Portaria Interministerial MPS/MF nº 13/2026"},
+      "rpps": {"aliquota": 0.14, "lei": "Lei Municipal 1.232/2020", "patronal": "24% no magistério (20% + 4% suplementar) e 16% nos demais (14% + 2%), pela Lei Municipal 1.615/2026, desde julho de 2026"}
+    }
+  ],
+  "anos": [
+    {
+      "ano": 2026,
+      "faixas": [[29145.60, 0, 0], [33919.80, 0.075, 2185.92], [45012.60, 0.15, 4729.92], [55976.16, 0.225, 8105.88], [null, 0.275, 10904.76]],
+      "dependente": 2275.08,
+      "educacao": 3561.50,
+      "simplificado_pct": 0.20,
+      "simplificado_teto": 17640.00,
+      "parcela65": 1903.98,
+      "reducao": {"zera_ate": 60000.00, "maximo": 2694.15, "ate": 88200.00, "a": 8429.73, "b": 0.095575, "lei": "Lei 15.270/2025"}
+    }
+  ]
+}
